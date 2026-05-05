@@ -1,0 +1,4 @@
+This is a file which is created by my program!!
+
+I am so happy to make a function in my C program.
+Third line but it won't be printed
